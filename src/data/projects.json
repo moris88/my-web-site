@@ -616,13 +616,6 @@
 						"it": "Tool",
 						"en": "Tool"
 					}
-				},
-				{
-					"icon": "✨",
-					"label": {
-						"it": "Nuovo",
-						"en": "New"
-					}
 				}
 			]
 		},
@@ -762,6 +755,43 @@
 					"label": {
 						"it": "Gioco",
 						"en": "Game"
+					}
+				}
+			]
+		},
+		{
+			"id": 23,
+			"title": "Dev Hub",
+			"description": {
+				"it": "Dev Hub è la cassetta degli attrezzi di uno sviluppatore, in un'unica app desktop per Windows 11 (funziona anche su Linux) con interfaccia in italiano e licenza MIT. Raccoglie stime e analisi dei progetti con l'AI, progetti e calendario, note, posta, documenti, Git e GitHub, Claude Code, IDE, terminale, un browser interno e una serie di strumenti di utilità come JSON, SQL, API, Docker e backup protetti da password, con un assistente AI che conosce i tuoi dati. Tutto resta sul tuo computer, in file JSON nella cartella che scegli, e la chiave API non arriva mai all'interfaccia.",
+				"en": "Dev Hub is a developer's toolbox, all in a single desktop app for Windows 11 (also works on Linux) with an Italian interface and MIT license. It collects project estimates and analysis with AI, projects and calendar, notes, mail, documents, Git and GitHub, Claude Code, IDE, terminal, an internal browser, and a series of utility tools like JSON, SQL, API, Docker, and password-protected backups, with an AI assistant that knows your data. Everything stays on your computer, in JSON files in the folder you choose, and the API key never reaches the interface." 
+			},
+			"image": {
+				"src": "/projects/23.webp",
+				"alt": "Dev Hub"
+			},
+			"public": true,
+			"url": "https://devhub.mauriziotolomeo.it",
+			"github": "https://github.com/moris88/dev-hub",
+			"tags": [
+				"Electron",
+				"Typescript",
+				"React",
+				"TailwindCSS"
+			],
+			"badges": [
+				{
+					"icon": "🛠",
+					"label": {
+						"it": "Tool",
+						"en": "Tool"
+					}
+				},
+				{
+					"icon": "✨",
+					"label": {
+						"it": "Nuovo",
+						"en": "New"
 					}
 				}
 			]
