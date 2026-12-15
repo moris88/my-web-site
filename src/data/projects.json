@@ -1,73 +1,6 @@
 {
 	"projects": [
 		{
-			"id": 2,
-			"title": {
-				"it": "Conteggio Consumo Condominio",
-				"en": "Consumption Tracking App"
-			},
-			"description": {
-				"it": "Conteggio Consumo Condominio è una web app interamente client-side per calcolare e ripartire in modo equo e trasparente i costi delle bollette di un condominio. Offre due modalità: per la bolletta dell'acqua (pensata per AQP - Acquedotto Pugliese o fornitori simili, con un contatore per ogni condomino) calcola il consumo effettivo dalla differenza tra le letture, ripartisce le voci variabili in proporzione al consumo reale, distingue automaticamente residenti e non residenti e segnala eventuali discrepanze tra il contatore generale e la somma dei singoli; per la luce delle scale divide in parti uguali il totale della bolletta, incluse commissioni postali e spese di gestione. I risultati si esportano in PDF o CSV. È realizzata con React 19, TypeScript, Vite e Tailwind CSS v4, con stato gestito da Zustand e salvato nel localStorage, e test con Vitest (coverage minima del 70%).",
-				"en": "Consumption Tracking App is a fully client-side web app for splitting a condominium's utility bills fairly and transparently. It has two modes: for the water bill (designed for AQP - Acquedotto Pugliese or similar providers, where each resident has their own meter) it computes actual consumption from meter readings, splits the variable items in proportion to real usage, automatically handles residents and non-residents differently and flags discrepancies between the main meter and the sum of the individual ones; for stairway lighting it divides the bill total equally, including postal fees and management costs. Results can be exported to PDF or CSV. It is built with React 19, TypeScript, Vite and Tailwind CSS v4, with state managed by Zustand and persisted in localStorage, and tested with Vitest (70% minimum coverage)."
-			},
-			"image": {
-				"src": "/projects/2.webp",
-				"alt": {
-					"it": "Conteggio Consumo Condominio App",
-					"en": "Consumption Tracking App"
-				}
-			},
-			"public": true,
-			"url": "https://condominium.mauriziotolomeo.it/",
-			"github": "https://github.com/moris88/conteggio-consumo-condominio",
-			"tags": [
-				"React",
-				"Typescript",
-				"TailwindCSS",
-				"Vitejs"
-			],
-			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
-					}
-				}
-			]
-		},
-		{
-			"id": 4,
-			"title": "PDF Merged IT",
-			"description": {
-				"it": "PDF Merged IT è un'applicazione web che permette di unire più file PDF in un unico documento direttamente nel browser, senza caricare nulla su un server. Basta selezionare i PDF dal proprio dispositivo (anche più file contemporaneamente), scegliere facoltativamente il nome del file finale e avviare l'unione: l'app mostra un'anteprima del documento risultante, che può poi essere scaricato con un clic, e consente di ripartire subito con una nuova unione. È sviluppata con React, TypeScript e Vite, usa la libreria pdf-lib per la manipolazione dei PDF e Tailwind CSS con le icone Iconoir per un'interfaccia semplice e intuitiva.",
-				"en": "PDF Merged IT is a web application that merges multiple PDF files into a single document directly in the browser, without uploading anything to a server. Just select the PDFs from your device (several at once if you like), optionally choose the name of the output file and start the merge: the app shows a preview of the resulting document, which can then be downloaded with one click, and lets you immediately start a new merge. It is built with React, TypeScript and Vite, uses the pdf-lib library for PDF manipulation and Tailwind CSS with Iconoir icons for a simple and intuitive interface."
-			},
-			"image": {
-				"src": "/projects/4.webp",
-				"alt": "PDF Merged IT App"
-			},
-			"public": true,
-			"url": "https://pdf-merged.mauriziotolomeo.it/",
-			"github": "https://github.com/moris88/pdf-merged",
-			"tags": [
-				"React",
-				"Typescript",
-				"TailwindCSS",
-				"Vitejs",
-				"pdf-lib"
-			],
-			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
-					}
-				}
-			]
-		},
-		{
 			"id": 6,
 			"title": {
 				"it": "Creditsafe Business Report per Zoho CRM",
@@ -137,43 +70,6 @@
 			]
 		},
 		{
-			"id": 8,
-			"title": "Deluge Editor",
-			"description": {
-				"it": "Deluge Editor è un editor web minimale per scrivere, gestire ed eseguire script Deluge, il linguaggio di scripting della piattaforma Zoho. Offre un'interfaccia essenziale basata su Monaco Editor (lo stesso motore di VS Code) con pannelli ridimensionabili, permette di inserire facilmente i valori degli argomenti richiesti dallo script, valida l'input e gestisce gli errori, ed esegue lo script con un solo clic. È sviluppato con React e TypeScript.",
-				"en": "Deluge Editor is a minimal web editor for writing, managing and running Deluge scripts, the scripting language of the Zoho platform. It offers a clean interface built on Monaco Editor (the same engine as VS Code) with resizable panels, makes it easy to enter the argument values the script requires, validates input and handles errors, and runs the script with a single click. It is built with React and TypeScript."
-			},
-			"image": {
-				"src": "/projects/8.webp",
-				"alt": "Deluge Editor"
-			},
-			"public": true,
-			"url": "https://deluge-editor.mauriziotolomeo.it/",
-			"github": "https://github.com/moris88/deluge-editor",
-			"tags": [
-				"React",
-				"Typescript",
-				"TailwindCSS",
-				"Vitejs"
-			],
-			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
-					}
-				},
-				{
-					"icon": "🚧",
-					"label": {
-						"it": "Work in Progress",
-						"en": "Work in Progress"
-					}
-				}
-			]
-		},
-		{
 			"id": 11,
 			"title": "Wedding Gift Planner App",
 			"description": {
@@ -199,66 +95,6 @@
 					"label": {
 						"it": "Tool",
 						"en": "Tool"
-					}
-				}
-			]
-		},
-		{
-			"id": 13,
-			"title": "JSON Formatter",
-			"description": {
-				"it": "JSON Formatter è un'applicazione web per validare, formattare e navigare strutture JSON complesse. Il JSON viene validato in tempo reale con un feedback immediato sugli errori di sintassi, e il risultato si esplora in una vista ad albero collassabile con colori distinti per chiavi, stringhe, numeri e booleani. Pulsanti rapidi permettono di incollare il testo grezzo e copiare la versione formattata, mentre gli ultimi 5 JSON elaborati vengono salvati automaticamente nel localStorage. Il layout è ottimizzato per desktop e mobile, con un editor a comparsa. È sviluppata con React 19, TypeScript, Vite 8, Tailwind CSS 4 e Biome, senza dipendenze esterne oltre a React.",
-				"en": "JSON Formatter is a web application for validating, formatting and navigating complex JSON structures. JSON is validated in real time with instant feedback on syntax errors, and the result can be explored in a collapsible tree view with distinct colors for keys, strings, numbers and booleans. Quick buttons let you paste raw text and copy the formatted version, while the last 5 processed JSON documents are saved automatically in localStorage. The layout is optimized for desktop and mobile, with a slide-in editor. It is built with React 19, TypeScript, Vite 8, Tailwind CSS 4 and Biome, with no external dependencies beyond React."
-			},
-			"image": {
-				"src": "/projects/13.webp",
-				"alt": "JSON Formatter"
-			},
-			"public": true,
-			"url": "https://json-formatter.mauriziotolomeo.it/",
-			"github": "https://github.com/moris88/json-formatter",
-			"tags": [
-				"React",
-				"Typescript",
-				"TailwindCSS",
-				"Vitejs"
-			],
-			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
-					}
-				}
-			]
-		},
-		{
-			"id": 14,
-			"title": "Snake Game",
-			"description": {
-				"it": "Snake Game è una versione moderna del classico gioco Snake, giocabile direttamente nel browser. Su desktop il serpente si controlla con le frecce direzionali o con i tasti WASD, mentre su smartphone e tablet compare un D-Pad virtuale a schermo. È sviluppato con React, TypeScript, Tailwind CSS e Vite, senza librerie esterne oltre a React, e usa Biome per la qualità del codice.",
-				"en": "Snake Game is a modern take on the classic Snake game, playable right in the browser. On desktop the snake is controlled with the arrow keys or WASD, while on smartphones and tablets an on-screen virtual D-pad appears. It is built with React, TypeScript, Tailwind CSS and Vite, with no external libraries beyond React, and uses Biome for code quality."
-			},
-			"image": {
-				"src": "/projects/14.webp",
-				"alt": "Snake Game"
-			},
-			"public": true,
-			"url": "https://snake.mauriziotolomeo.it/",
-			"github": "https://github.com/moris88/snake-game",
-			"tags": [
-				"React",
-				"Typescript",
-				"TailwindCSS",
-				"Vitejs"
-			],
-			"badges": [
-				{
-					"icon": "🎮",
-					"label": {
-						"it": "Gioco",
-						"en": "Game"
 					}
 				}
 			]
@@ -482,7 +318,7 @@
 			"title": "Dev Hub",
 			"description": {
 				"it": "Dev Hub è la cassetta degli attrezzi di uno sviluppatore, in un'unica app desktop per Windows 11 (funziona anche su Linux) con interfaccia in italiano e licenza MIT. Raccoglie stime e analisi dei progetti con l'AI, progetti e calendario, note, posta, documenti, Git e GitHub, Claude Code, IDE, terminale, un browser interno e una serie di strumenti di utilità come JSON, SQL, API, Docker e backup protetti da password, con un assistente AI che conosce i tuoi dati. Tutto resta sul tuo computer, in file JSON nella cartella che scegli, e la chiave API non arriva mai all'interfaccia.",
-				"en": "Dev Hub is a developer's toolbox, all in a single desktop app for Windows 11 (also works on Linux) with an Italian interface and MIT license. It collects project estimates and analysis with AI, projects and calendar, notes, mail, documents, Git and GitHub, Claude Code, IDE, terminal, an internal browser, and a series of utility tools like JSON, SQL, API, Docker, and password-protected backups, with an AI assistant that knows your data. Everything stays on your computer, in JSON files in the folder you choose, and the API key never reaches the interface." 
+				"en": "Dev Hub is a developer's toolbox, all in a single desktop app for Windows 11 (also works on Linux) with an Italian interface and MIT license. It collects project estimates and analysis with AI, projects and calendar, notes, mail, documents, Git and GitHub, Claude Code, IDE, terminal, an internal browser, and a series of utility tools like JSON, SQL, API, Docker, and password-protected backups, with an AI assistant that knows your data. Everything stays on your computer, in JSON files in the folder you choose, and the API key never reaches the interface."
 			},
 			"image": {
 				"src": "/projects/23.webp",
