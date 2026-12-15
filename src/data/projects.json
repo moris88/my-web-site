@@ -1,39 +1,6 @@
 {
 	"projects": [
 		{
-			"id": 1,
-			"title": "Todo App",
-			"description": {
-				"it": "ToDo Manager è un'applicazione web per la gestione di attività personali e di team, costruita in React 19 e TypeScript e progettata per funzionare senza backend: tutti i dati restano nel browser, senza account né server. Ogni task può avere sottotask, tag, scadenze, note in Markdown con anteprima, quattro livelli di priorità (da Urgente a Bassa) e un ciclo di vita completo che va da Backlog a Done, passando per Review, Testing e Blocked. Le attività si organizzano in progetti e sprint con colori, date e stati propri, e si consultano tramite filtri avanzati, ordinamento, paginazione, una vista calendario e una sezione statistiche con grafici Recharts. Il cestino con soft-delete permette di ripristinare task, progetti e sprint eliminati per errore, mentre notifiche in-app avvisano dei task in scadenza. Sono disponibili export/import CSV per singolo modulo e backup completo in JSON, limiti configurabili sui task attivi, interfaccia in italiano e inglese, tema scuro e animazioni con Framer Motion. Lo stato è gestito con Jotai e il codice è coperto da test con Vitest e React Testing Library.",
-				"en": "ToDo Manager is a web application for managing personal and team tasks, built with React 19 and TypeScript and designed to work without a backend: all data stays in the browser, with no accounts or servers. Each task can have subtasks, tags, due dates, Markdown notes with live preview, four priority levels (from Urgent to Low) and a full lifecycle from Backlog to Done, including Review, Testing and Blocked. Tasks are organized into projects and sprints with their own colors, dates and statuses, and can be explored through advanced filters, sorting, pagination, a calendar view and a statistics section with Recharts charts. A soft-delete trash lets you restore tasks, projects and sprints deleted by mistake, while in-app notifications warn about upcoming deadlines. It offers per-module CSV import/export and full JSON backups, configurable limits on active tasks, an Italian and English interface, dark mode and Framer Motion animations. State is managed with Jotai and the code is tested with Vitest and React Testing Library."
-			},
-			"image": {
-				"src": "/projects/1.webp",
-				"alt": "Todo App"
-			},
-			"public": true,
-			"url": "https://todolist.mauriziotolomeo.it/",
-			"github": "https://github.com/moris88/project-todolist",
-			"tags": [
-				"React",
-				"Typescript",
-				"TailwindCSS",
-				"Vitejs",
-				"React-icons",
-				"Recharts",
-				"Remark-gfm"
-			],
-			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
-					}
-				}
-			]
-		},
-		{
 			"id": 2,
 			"title": {
 				"it": "Conteggio Consumo Condominio",
@@ -70,42 +37,6 @@
 			]
 		},
 		{
-			"id": 3,
-			"title": "CLI Backup Script",
-			"description": {
-				"it": "CLI Backup Script è un'utilità a riga di comando scritta in TypeScript per creare ed estrarre rapidamente archivi ZIP di backup di un progetto. Da un menu iniziale si sceglie se comprimere o decomprimere; in fase di backup si selezionano in modo interattivo i file e le cartelle da includere, mentre cartelle pesanti o inutili come node_modules, dist, .git e i backup precedenti vengono escluse automaticamente. L'archivio viene protetto con una password sicura di 14 caratteri generata automaticamente e compresso al livello massimo, con un nome suggerito in base alla data (backup_YYYY-MM-DD.zip), conferma prima di sovrascrivere file esistenti e avanzamento in tempo reale. Può essere usato come pacchetto locale o installato globalmente. È sviluppato con Inquirer, archiver e adm-zip, compilato con esbuild, testato con Jest e verificato a ogni push tramite GitHub Actions.",
-				"en": "CLI Backup Script is a TypeScript command-line utility for quickly creating and extracting ZIP backup archives of a project. An initial menu lets you choose between compressing and extracting; when backing up, you interactively select the files and folders to include, while heavy or unnecessary folders such as node_modules, dist, .git and previous backups are excluded automatically. The archive is protected with an automatically generated 14-character password and compressed at the maximum level, with a date-based suggested name (backup_YYYY-MM-DD.zip), confirmation before overwriting existing files and real-time progress. It can be used as a local package or installed globally. It is built with Inquirer, archiver and adm-zip, bundled with esbuild, tested with Jest and checked on every push through GitHub Actions."
-			},
-			"image": {
-				"src": "/projects/3.webp",
-				"alt": "CLI Backup Script"
-			},
-			"public": true,
-			"github": "https://github.com/moris88/backup-cli",
-			"tags": [
-				"Javascript",
-				"Node.js",
-				"CLI",
-				"File System"
-			],
-			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
-					}
-				},
-				{
-					"icon": "💤",
-					"label": {
-						"it": "Inattivo",
-						"en": "Inactive"
-					}
-				}
-			]
-		},
-		{
 			"id": 4,
 			"title": "PDF Merged IT",
 			"description": {
@@ -125,43 +56,6 @@
 				"TailwindCSS",
 				"Vitejs",
 				"pdf-lib"
-			],
-			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
-					}
-				}
-			]
-		},
-		{
-			"id": 5,
-			"title": {
-				"it": "Generatore di Fattura IT",
-				"en": "Invoice Generator IT"
-			},
-			"description": {
-				"it": "Generatore di Fattura IT è un'applicazione web per creare fatture e scaricarle in formato PDF in pochi passaggi. Si compila un modulo interattivo con i dati della fattura, si aggiunge una firma disegnata a mano in un apposito riquadro (una firma grafica, non legalmente vincolante) e con un clic su \"Genera Fattura\" si ottiene il PDF pronto da scaricare, con la possibilità di visualizzarne un'anteprima. È sviluppata con React, TypeScript, Vite e Tailwind CSS; per la generazione del documento usa jsPDF, pdf-lib e html2canvas, mentre la firma è gestita con react-signature-canvas.",
-				"en": "Invoice Generator IT is a web application for creating invoices and downloading them as PDF in a few steps. You fill in an interactive form with the invoice details, add a hand-drawn signature in a dedicated box (a graphic signature, not legally binding) and with one click on \"Generate Invoice\" you get a PDF ready to download, with a preview available. It is built with React, TypeScript, Vite and Tailwind CSS; it uses jsPDF, pdf-lib and html2canvas to generate the document, while the signature is handled with react-signature-canvas."
-			},
-			"image": {
-				"src": "/projects/5.webp",
-				"alt": "Invoice Generator IT App"
-			},
-			"public": true,
-			"url": "https://invoice-generator.mauriziotolomeo.it/",
-			"github": "https://github.com/moris88/generatore-di-fattura",
-			"tags": [
-				"React",
-				"Typescript",
-				"TailwindCSS",
-				"Vitejs",
-				"pdf-lib",
-				"react-signature-canvas",
-				"jspdf",
-				"html2canvas"
 			],
 			"badges": [
 				{
@@ -280,70 +174,6 @@
 			]
 		},
 		{
-			"id": 9,
-			"title": "React-PDF-Editor",
-			"description": {
-				"it": "React-PDF-Editor è un'applicazione web per creare documenti PDF a partire da template con placeholder. Il contenuto del documento si scrive in un editor rich text basato su Tiptap, con supporto a immagini, link e tabelle, e i dati con cui riempire i placeholder si inseriscono tramite un editor JSON dedicato; l'app unisce template e dati e genera il PDF personalizzato con @react-pdf/renderer, convertendo l'HTML con react-pdf-html. Include anche un editor di codice con evidenziazione della sintassi per modificare direttamente il sorgente del template. È sviluppata con React, TypeScript e Vite ed è in fase alpha: le funzionalità sono ancora in evoluzione.",
-				"en": "React-PDF-Editor is a web application for creating PDF documents from templates with placeholders. The document content is written in a Tiptap-based rich text editor, with support for images, links and tables, and the data used to fill the placeholders is entered through a dedicated JSON editor; the app merges template and data and generates the customized PDF with @react-pdf/renderer, converting the HTML with react-pdf-html. It also includes a code editor with syntax highlighting for editing the template source directly. It is built with React, TypeScript and Vite and is in alpha: its features are still evolving."
-			},
-			"image": {
-				"src": "/projects/9.webp",
-				"alt": "React-PDF-Editor"
-			},
-			"public": true,
-			"url": "https://react-pdf-editor.mauriziotolomeo.it/",
-			"github": "https://github.com/moris88/React-PDF-Editor",
-			"tags": [
-				"React",
-				"Typescript",
-				"TailwindCSS",
-				"Vitejs",
-				"pdf-lib"
-			],
-			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
-					}
-				}
-			]
-		},
-		{
-			"id": 10,
-			"title": "Journaling App",
-			"description": {
-				"it": "DevJournal è un diario quotidiano in Markdown, local-first, pensato in particolare per gli sviluppatori. L'editor supporta il Markdown completo con anteprima live ed evidenziazione della sintassi nei blocchi di codice, e permette di arricchire le note con immagini e trascrizioni vocali grazie a un motore di riconoscimento ottimizzato anche per mobile. L'intelligenza artificiale (a scelta tra Google Gemini, Anthropic Claude e OpenAI, con modelli personalizzabili) rielabora le note con un clic mantenendone l'intento originale, e una chat permette di interrogare il proprio diario per riassumere i progressi o fare brainstorming. Le note hanno una cronologia delle revisioni con annullamento, si sfogliano da una vista calendario e si esportano o importano come unico file JSON. Note e chiavi API restano nel browser. L'interfaccia è responsive, in italiano e inglese, con tema scuro. È sviluppata con React 19, TypeScript, Tailwind CSS 4 e Zustand.",
-				"en": "DevJournal is a local-first Markdown daily journal designed especially for developers. The editor supports full Markdown with live preview and syntax highlighting in code blocks, and lets you enrich notes with images and voice transcriptions thanks to a speech recognition engine that is also optimized for mobile. AI (your choice of Google Gemini, Anthropic Claude or OpenAI, with customizable models) reworks your notes with one click while keeping their original intent, and a chat lets you query your journal to summarize progress or brainstorm ideas. Notes have a revision history with undo, can be browsed from a calendar view and exported or imported as a single JSON file. Notes and API keys stay in the browser. The interface is responsive, in Italian and English, with dark mode. It is built with React 19, TypeScript, Tailwind CSS 4 and Zustand."
-			},
-			"image": {
-				"src": "/projects/10.webp",
-				"alt": "Journaling App"
-			},
-			"public": true,
-			"url": "https://journaling.mauriziotolomeo.it/",
-			"github": "https://github.com/moris88/journaling-dev",
-			"tags": [
-				"React",
-				"Typescript",
-				"TailwindCSS",
-				"Vitejs",
-				"AI",
-				"Speech-to-Text",
-				"Markdown"
-			],
-			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
-					}
-				}
-			]
-		},
-		{
 			"id": 11,
 			"title": "Wedding Gift Planner App",
 			"description": {
@@ -364,44 +194,6 @@
 				"Vitejs"
 			],
 			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
-					}
-				}
-			]
-		},
-		{
-			"id": 12,
-			"title": "AI Project Estimator",
-			"description": {
-				"it": "AI Project Estimator è uno strumento basato sull'intelligenza artificiale che aiuta sviluppatori e project manager a generare in pochi secondi stime di progetto dettagliate. Si sceglie lo stack tecnologico tramite un selettore interattivo, si definisce l'ambito (Frontend, Backend, Fullstack o Mobile) e si descrivono i requisiti: un modello linguistico, a scelta tra Google Gemini, OpenAI e Anthropic Claude, restituisce la suddivisione dei compiti, le tempistiche stimate e le note tecniche. La stima può essere esportata in un PDF professionale da condividere con i clienti. Le chiavi API sono salvate solo localmente e non passano da server intermedi. Funziona sia nel browser sia come app desktop Electron per Windows e Linux, ed è sviluppato con React 19, TypeScript, Vite, Tailwind CSS e Biome.",
-				"en": "AI Project Estimator is an AI-powered tool that helps developers and project managers generate detailed project estimates in seconds. You pick the tech stack with an interactive selector, define the scope (Frontend, Backend, Fullstack or Mobile) and describe the requirements: a language model of your choice among Google Gemini, OpenAI and Anthropic Claude returns a task breakdown, estimated timelines and technical notes. The estimate can be exported to a professional PDF to share with clients. API keys are stored locally only and never go through intermediate servers. It runs both in the browser and as an Electron desktop app for Windows and Linux, and is built with React 19, TypeScript, Vite, Tailwind CSS and Biome."
-			},
-			"image": {
-				"src": "/projects/12.webp",
-				"alt": "AI Project Estimator"
-			},
-			"public": true,
-			"url": "https://ai-estimator.mauriziotolomeo.it/",
-			"github": "https://github.com/moris88/AI-Project-Estimator",
-			"tags": [
-				"AI",
-				"React",
-				"Typescript",
-				"TailwindCSS",
-				"Vitejs"
-			],
-			"badges": [
-				{
-					"icon": "🤖",
-					"label": {
-						"it": "AI",
-						"en": "AI"
-					}
-				},
 				{
 					"icon": "🛠",
 					"label": {
@@ -541,51 +333,6 @@
 			]
 		},
 		{
-			"id": 17,
-			"title": "Schedule Week Work",
-			"description": {
-				"it": "Schedule Week Work è un planner settimanale che organizza in automatico la settimana lavorativa a partire da orari, impegni e priorità. Si configurano giorni e orari di lavoro, pausa pranzo, giornate con uscita anticipata, festivi e blocchi fissi ricorrenti, poi si inseriscono i progetti della settimana con priorità P1, P2 o P3 e un budget di ore: il motore di pianificazione distribuisce gli slot negli spazi liberi rispettando limiti giornalieri e settimanali. Meeting, emergenze (al massimo una al giorno), permessi e ferie hanno la precedenza: quando vengono aggiunti, il piano sposta solo gli slot che si sovrappongono e segnala i conflitti. Gli slot si aggiungono cliccando su uno spazio libero e si spostano trascinandoli nel calendario, con stato di avanzamento per ogni attività. A fine settimana un report riepiloga il carico per tipo e per progetto, e una retrospettiva permette di lasciare una nota che viene riproposta il lunedì successivo. I dati restano nel browser e le settimane passate vengono archiviate in automatico. È sviluppato con React, TypeScript, Vite, Tailwind CSS e Jotai.",
-				"en": "Schedule Week Work is a weekly planner that automatically organizes your working week based on hours, commitments and priorities. You configure working days and hours, lunch break, days with an early finish, holidays and recurring fixed blocks, then add the week's projects with P1, P2 or P3 priority and an hour budget: the scheduling engine distributes slots into free time while respecting daily and weekly limits. Meetings, emergencies (at most one per day), leave and vacation take precedence: when they are added, the plan moves only the overlapping slots and flags conflicts. Slots are added by clicking a free space and moved by dragging them on the calendar, with a progress status for each activity. At the end of the week a report summarizes the workload by type and by project, and a retrospective lets you leave a note that is shown again the following Monday. Data stays in the browser and past weeks are cleaned up automatically. It is built with React, TypeScript, Vite, Tailwind CSS and Jotai."
-			},
-			"image": {
-				"src": "/projects/17.webp",
-				"alt": "Schedule Week Dev"
-			},
-			"public": true,
-			"url": "https://schedule-week.mauriziotolomeo.it/",
-			"github": "https://github.com/moris88/schedule-week-dev",
-			"tags": [
-				"React",
-				"Typescript",
-				"TailwindCSS",
-				"Vitejs",
-				"Jotai"
-			],
-			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
-					}
-				},
-				{
-					"icon": "🚧",
-					"label": {
-						"it": "Work in Progress",
-						"en": "Work in Progress"
-					}
-				},
-				{
-					"icon": "✨",
-					"label": {
-						"it": "Nuovo",
-						"en": "New"
-					}
-				}
-			]
-		},
-		{
 			"id": 18,
 			"title": "Randlotto",
 			"description": {
@@ -697,35 +444,6 @@
 					"label": {
 						"it": "Formazione",
 						"en": "Training"
-					}
-				}
-			]
-		},
-		{
-			"id": 21,
-			"title": "Sticky Notes",
-			"description": {
-				"it": "Note adesive è un’app desktop per Windows che porta i post-it direttamente sullo schermo, con una dashboard per gestire tutte le note in un unico elenco, una sezione dedicata alle note fissate e una vista calendario per seguire le scadenze, mentre ogni nota può diventare un post-it sempre in primo piano che si può ridurre al solo titolo, espandere o chiudere quando serve. Le note si scrivono in Markdown con anteprima formattata, risaltano visivamente se hanno una scadenza o dei tag, e vengono salvate come semplici file .md in una cartella scelta dall’utente, così restano leggibili anche fuori dall’app. Il tema può essere chiaro o scuro, con uno stile “carta e inchiostro” sobrio e leggibile.",
-				"en": "Sticky Notes is a Windows desktop app that brings post-it notes directly to the screen, with a dashboard to manage all notes in a single list, a section for pinned notes, and a calendar view to track deadlines, while each note can become a post-it always on top that can be minimized to the title only, expanded, or closed as needed. Notes are written in Markdown with formatted preview, visually stand out if they have a deadline or tags, and are saved as simple .md files in a user-chosen folder, so they remain readable even outside the app. The theme can be light or dark, with a sober and readable 'paper and ink' style."
-			},
-			"image": {
-				"src": "/projects/21.webp",
-				"alt": "Sticky Notes"
-			},
-			"public": true,
-			"github": "https://github.com/moris88/sticky-notes",
-			"tags": [
-				"Typescript",
-				"React",
-				"Markdown",
-				"Electron"
-			],
-			"badges": [
-				{
-					"icon": "🛠",
-					"label": {
-						"it": "Tool",
-						"en": "Tool"
 					}
 				}
 			]
